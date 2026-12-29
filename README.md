@@ -1,5 +1,7 @@
 # LeanDash · 사내 업무 관리 서비스
 
+[Notion 프로젝트 개요](https://boggy-step-812.notion.site/03-LeanDash-445d9a7c095e810b8d8ec1944ba8264c) · [문의·부서 관리 요구사항](https://boggy-step-812.notion.site/445d9a7c095e81239108ff8de7e95c56)
+
 [팀 원본 저장소](https://github.com/kdtLEANDASH/2026leandash) · 2026년 3월 ~ 6월 · 6인 팀 · 김두현, 백엔드 개발
 
 직원이 공지를 조회하고 담당 부서에 문의를 보내는 사내 서비스입니다. 계정과 부서 관리, 공지, 검색, 문의 기능을 맡았습니다. 이 문서에서는 직접 구현한 권한 검사와 브랜치별 변경 기록을 정리합니다.
